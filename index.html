@@ -63,3 +63,9 @@
 </body>
 </html>
 const WHATSAPP_NUMBER = "201065177360";
+const WHATSAPP_NUMBER = "201065177360";
+
+function sendOrderToWhatsApp(orderText) {
+  const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(orderText)}`;
+  window.open(url, "_blank", "noopener,noreferrer");
+}
